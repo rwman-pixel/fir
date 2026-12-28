@@ -1,0 +1,25 @@
+.App {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.btn {
+  transition: all 500ms !important;
+  -webkit-transition: all 500ms !important;
+  -moz-transition: all 500ms !important;
+  -ms-transition: all 500ms !important;
+  -o-transition: all 500ms !important;
+}
+.btn:hover {
+  background-color: rgb(195, 190, 190) !important;
+  box-shadow: 0px 7px 7px rgba(0, 0, 0, 4);
+}
+
+.btnn {
+  transition: all 500ms !important;
+  -webkit-transition: all 500ms !important;
+  -moz-transition: all 500ms !important;
+  -ms-transition: all 500ms !important;
+  -o-transition: all 500ms !important;
+  background-color: red;
+}
